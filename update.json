@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "title": "v1.0.0 - Initial Release",
-  "notes": "- Real-time NSE Active & Removed company tracking (Mainboard + SME)\n- 1-Year Security-wise Price Volume & Deliverable Position downloader\n- Calendar picker + auto DD/MM/YYYY input\n- Exact rupee-level TURNOVER ₹ and Indian numbering system",
-  "download_url": "https://github.com/shanu31396/nse-data-manager-releases/releases/download/v1.0.0/NSE_Data_Manager_Setup.exe",
-  "release_page_url": "https://github.com/shanu31396/nse-data-manager-releases/releases/tag/v1.0.0",
+  "version": "1.0.1",
+  "title": "v1.0.1 - Branded NSE Icon & UI Improvements",
+  "notes": "- Added official branded NSE app icon (window, taskbar & desktop shortcut)\n- Moved Check for Updates neatly under Help menu + bottom status bar\n- Added automatic hourly background update checks",
+  "download_url": "https://github.com/shanu31396/nse-data-manager-releases/releases/download/v1.0.1/NSE_Data_Manager_Setup.exe",
+  "release_page_url": "https://github.com/shanu31396/nse-data-manager-releases/releases/tag/v1.0.1",
   "next_manifest_url": ""
 }
